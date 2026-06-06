@@ -10,6 +10,6 @@ public class TaskController {
 
     @GetMapping("/tasks")
     public List<String> tasks() {
-        return List.of("learn git merge", "practice rebase");
+        return List.of("learn git merge", "practice rebase", "review squash merge");
     }
 }
